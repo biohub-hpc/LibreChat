@@ -9,7 +9,8 @@ services:
     #   context: .
     #   dockerfile: Dockerfile.multi
     #   target: api-build
-    image: ghcr.io/danny-avila/librechat-dev-api:latest
+    #image: ghcr.io/danny-avila/librechat-dev-api:latest
+    image: docker.io/library/my-image
     container_name: LibreChat-API
     ports:
       - 3080:3080

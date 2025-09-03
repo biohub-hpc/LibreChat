@@ -1,0 +1,40 @@
+model_list:
+  - model_name: gpt-3.5-turbo
+    litellm_params:
+      model: azure/<your-azure-model-deployment>
+      api_base: os.environ/AZURE_API_BASE # runs os.getenv("AZURE_API_BASE")
+      api_key: os.environ/AZURE_API_KEY # runs os.getenv("AZURE_API_KEY")
+      api_version: "2023-07-01-preview"
+
+
+# liteLLM_config.yaml
+
+proxy:
+  host: "0.0.0.0"  # The address the proxy should bind to. '0.0.0.0' makes it accessible from anywhere.
+  port: 8080       # The port the proxy listens on for incoming requests.
+  
+openai:
+  api_key: "your-openai-api-key-here"  # Your OpenAI API key for accessing the service.
+  endpoint: "https://api.openai.com/v1"  # OpenAI API endpoint.
+  model: "gpt-3.5-turbo"  # The model you want to use. Replace with your model choice.
+  
+rate_limiter:
+  enabled: true    # Enable rate limiting to avoid hitting API limits.
+  max_requests_per_minute: 60  # Set to appropriate value based on OpenAI's limits.
+  
+caching:
+  enabled: true    # Enable caching to reduce redundant API calls.
+  cache_dir: "/tmp/litellm_cache"  # Where to store cache files.
+  cache_time: 300  # Time in seconds to cache responses.
+
+logging:
+  level: "INFO"    # Log level can be DEBUG, INFO, WARNING, ERROR.
+  log_file: "/var/log/litellm_proxy.log"  # File to store logs.
+
+security:
+  require_auth: true  # Whether to require authentication for accessing the proxy.
+  allowed_ips:        # List of IPs allowed to access the proxy.
+    - "127.0.0.1"
+    - "192.168.1.0/24"
+
+logging_response_content: false  # Whether or not to log content of OpenAI responses for debugging.

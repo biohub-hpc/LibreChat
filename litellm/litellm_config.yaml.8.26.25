@@ -1,0 +1,189 @@
+model_list:
+  - model_name: openai/o1-2024-12-17
+    litellm_params:
+      model: openai/o1-2024-12-17
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4.5-preview-2025-02-27
+    litellm_params:
+      model: openai/gpt-4.5-preview-2025-02-27
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo
+    litellm_params:
+      model: openai/gpt-3.5-turbo                          # The openai/ prefix will call openai.chat.completions.create
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4o
+    litellm_params:
+      model: text-completion-openai/gpt-3.5-turbo-instruct # The text-completion-openai/ prefix will call openai.completions.create
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/chatgpt-4o-latest
+    litellm_params:
+      model: openai/chatgpt-4o-latest
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4o-mini
+    litellm_params:
+      model: openai/gpt-4o-mini
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-0125
+    litellm_params:
+      model: openai/gpt-3.5-turbo-0125
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-0301
+    litellm_params:
+      model: openai/gpt-3.5-turbo-0301
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo
+    litellm_params:
+      model: openai/gpt-3.5-turbo
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4
+    litellm_params:
+      model: openai/gpt-4
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4-0613
+    litellm_params:
+      model: openai/gpt-4-0613
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4-vision-preview
+    litellm_params:
+      model: openai/gpt-4-vision-preview
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-0613
+    litellm_params:
+      model: openai/gpt-3.5-turbo-0613
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-16k-0613
+    litellm_params:
+      model: openai/gpt-3.5-turbo-16k-0613
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4-0125-preview
+    litellm_params:
+      model: openai/gpt-4-0125-preview
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4-turbo-preview
+    litellm_params:
+      model: openai/gpt-4-turbo-preview
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-4-1106-preview
+    litellm_params:
+      model: openai/gpt-4-1106-preview
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-1106
+    litellm_params:
+      model: openai/gpt-3.5-turbo-1106
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-instruct
+    litellm_params:
+      model: text-completion-openai/gpt-3.5-turbo-instruct
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-instruct-0914
+    litellm_params:
+      model: text-completion-openai/gpt-3.5-turbo-instruct-0914
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: openai/gpt-3.5-turbo-16k
+    litellm_params:
+      model: openai/gpt-3.5-turbo-16k                          # The openai/ prefix will call openai.chat.completions.create
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: ollama/llama3:latest
+    litellm_params:
+      model: ollama/llama3:latest   
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+  - model_name: ollama/llama3.3:70b
+    litellm_params:
+      model: ollama/llama3.3:70b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/qwen2.5-coder:3b 
+    litellm_params:
+      model: ollama/qwen2.5-coder:3b 
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/qwen2.5-coder:32b
+    litellm_params:
+      model: ollama/qwen2.5-coder:32b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/llama3.1:8b 
+    litellm_params:
+      model: ollama/llama3.1:8b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/phi4:latest
+    litellm_params:
+      model: ollama/phi4:latest
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/gemma3:4b
+    litellm_params:
+      model: ollama/gemma3:4b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/phi4-reasoning:latest
+    litellm_params:
+      model: ollama/phi4-reasoning:latest
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/qwen2.5-coder:1.5b-base
+    litellm_params:
+      model: ollama/qwen2.5-coder:1.5b-base
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/llama3.1:8b
+    litellm_params:
+      model: ollama/llama3.1:8b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/llama3.3:70b
+    litellm_params:
+      model: ollama/llama3.3:70b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/mistral:latest
+    litellm_params:
+      model: ollama/mistral:latest
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: ollama/granite-code:8b
+    litellm_params:
+      model: ollama/granite-code:8b
+      api_base: http://sam.clusternet:11434
+      api_key: "ollama"
+      drop_params: true
+  - model_name: gemini/gemini-1.5-pro-latest
+    litellm_params:
+      model: gemini/gemini-1.5-pro-latest
+      api_key: os.environ/GOOGLE_KEY
+      drop_params: true
+    litellm_settings:
+      parallel_tool_calls: True
+  - model_name: gemini/gemini-2.5-pro
+    litellm_params:
+      model: gemini/gemini-2.5-pro
+      api_key: os.environ/GOOGLE_KEY # Best practice for security
+      drop_params: true
+  - model_name: gemini/gemini-2.5-flash
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GOOGLE_KEY
+      drop_params: true
+  - model_name: gemini/gemini-2.0-flash
+    litellm_params:
+      model: gemini/gemini-2.0-flash
+      api_key: os.environ/GOOGLE_KEY
+      drop_params: true
+  - model_name: gemini/gemini-2.0-flash-lite
+    litellm_params:
+      drop_params: true
+      model: gemini/gemini-2.0-flash-lite
+      api_key: os.environ/GOOGLE_KEY

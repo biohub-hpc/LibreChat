@@ -1,0 +1,15 @@
+  - model_name: ollama/llama3:latest
+  - model_name: ollama/llama3.3:70b
+  - model_name: ollama/qwen2.5-coder:3b 
+  - model_name: ollama/qwen2.5-coder:32b
+  - model_name: ollama/llama3.1:8b 
+  - model_name: ollama/phi4:latest
+
+"ollama/gemma3:4b",
+"ollama/phi4-reasoning:latest",
+"ollama/qwen2.5-coder:1.5b-base",
+"ollama/nomic-embed-text:latest",
+"ollama/llama3.1:8b",
+"ollama/llama3.3:70b",
+"ollama/mistral:latest",
+"ollama/granite-code:8b",
