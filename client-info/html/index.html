@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLMs for Chan Zuckerberg Biohub Network Scientists: Latest Insights</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9fbfd;
+            color: #333;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+        h1, h2, h3 {
+            color: #0056b3; /* A scientific-blue tone */
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        h1 {
+            color: #004085;
+            text-align: center;
+            border-bottom: 3px solid #0056b3;
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: #004085;
+        }
+        .highlight {
+            background-color: #e6f7ff;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        /* Styles for the accordion/details elements */
+        details {
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            padding: 0px 10px; /* Adjust padding here */
+            background-color: #ffffff;
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            padding: 10px 0;
+            color: #004085;
+            list-style: none; /* Remove default arrow */
+        }
+        summary::-webkit-details-marker {
+            display: none; /* Hide arrow for Webkit browsers */
+        }
+        summary::before {
+            content: '►'; /* Custom arrow */
+            display: inline-block;
+            margin-right: 8px;
+            transition: transform 0.2s;
+        }
+        details[open] > summary::before {
+            content: '▼'; /* Custom arrow when open */
+            transform: rotate(0deg);
+        }
+        details[open] > summary {
+            border-bottom: 1px dashed #e0e0e0;
+            margin-bottom: 10px;
+        }
+        details p {
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        details ul {
+            list-style-type: circle;
+            margin-bottom: 10px;
+        }
+        details ul ul { /* For nested lists within details */
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Large Language Models (LLMs) for Chan Zuckerberg Biohub Network Scientists: Latest Insights</h1>
+
+    <div class="highlight">
+        <p>This page provides a high-level overview of LLMs relevant to scientific research, with a focus on considerations for Chan Zuckerberg Biohub Network Scientists. The field of LLMs is rapidly evolving, so continuous learning and critical evaluation are essential.</p>
+        <p>Click on the model families below for a brief description of their general strengths and weaknesses.</p>
+    </div>
+
+    <h2>1. Key LLM Models & Categories for Scientific Use</h2>
+    <p>LLMs vary significantly in their capabilities, cost, and access. For scientific applications, considerations often include accuracy, context window, fine-tuning potential, and data privacy. Below is a list of models currently available or in development:</p>
+
+    <h3>Available Models:</h3>
+    <p>Click on the model family summaries to reveal descriptions, strengths, and weaknesses.</p>
+
+    <details>
+        <summary><strong>OpenAI Models Overview</strong></summary>
+        <p>OpenAI offers a wide range of powerful models known for their strong general reasoning, code generation, and multimodal capabilities. Access is typically via API, and costs are usage-based.</p>
+        <ul>
+            <li>
+                <details>
+                    <summary><strong>GPT-3.5 Series (e.g., gpt-3.5-turbo, instruct, 16k)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Cost-effective, very fast, good for many general-purpose tasks, summarization, and quick drafts. Large context window available (16k). `instruct` models are good for specific instruction following.
+                        <br><strong>Weaknesses:</strong> Prone to more "hallucinations" than GPT-4/4o. Less advanced reasoning.
+                    </p>
+                    <ul>
+                        <li>openai/gpt-3.5-turbo</li>
+                        <li>openai/gpt-3.5-turbo-0125</li>
+                        <li>openai/gpt-3.5-turbo-1106</li>
+                        <li>openai/gpt-3.5-turbo-16k</li>
+                        <li>openai/gpt-3.5-turbo-instruct</li>
+                        <li>openai/gpt-3.5-turbo-instruct-0914</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>GPT-4 Series (e.g., gpt-4, gpt-4-turbo, gpt-4.1)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Highly capable in complex reasoning, coding, long-form content generation, and multi-step problem-solving. Generally more accurate and less prone to hallucinations than GPT-3.5. `Turbo` and `4.1` versions offer larger context, faster response, and more up-to-date knowledge.
+                        <br><strong>Weaknesses:</strong> More expensive and slower than GPT-3.5. Still requires careful prompting and verification.
+                    </p>
+                    <ul>
+                        <li>openai/gpt-4</li>
+                        <li>openai/gpt-4-0125-preview</li>
+                        <li>openai/gpt-4-0613</li>
+                        <li>openai/gpt-4-1106-preview</li>
+                        <li>openai/gpt-4.1</li>
+                        <li>openai/gpt-4.1-2025-04-14</li>
+                        <li>openai/gpt-4.1-mini</li>
+                        <li>openai/gpt-4.1-mini-2025-04-14</li>
+                        <li>openai/gpt-4.1-nano</li>
+                        <li>openai/gpt-4.1-nano-2025-04-14</li>
+                        <li>openai/gpt-4-turbo</li>
+                        <li>openai/gpt-4-turbo-2024-04-09</li>
+                        <li>openai/gpt-4-turbo-preview</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>GPT-4o Series (e.g., gpt-4o, gpt-4o-mini, various previews)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Latest flagship models focusing on "omnimodal" capabilities – seamlessly integrating text, audio, and vision. Excellent for real-time interactions, complex analysis involving multiple modalities, and general intelligence. `mini` versions offer high performance at a lower cost.
+                        <br><strong>Weaknesses:</strong> Cutting-edge models can have rapidly evolving features and pricing. Specific performance for niche scientific tasks may still require fine-tuning or RAG.
+                    </p>
+                    <ul>
+                        <li>openai/chatgpt-4o-latest</li>
+                        <li>openai/gpt-4o</li>
+                        <li>openai/gpt-4o-2024-05-13</li>
+                        <li>openai/gpt-4o-2024-08-06</li>
+                        <li>openai/gpt-4o-2024-11-20</li>
+                        <li>openai/gpt-4o-audio-preview</li>
+                        <li>openai/gpt-4o-audio-preview-2024-10-01</li>
+                        <li>openai/gpt-4o-audio-preview-2024-12-17</li>
+                        <li>openai/gpt-4o-audio-preview-2025-06-03</li>
+                        <li>openai/gpt-4o-mini</li>
+                        <li>openai/gpt-4o-mini-2024-07-18</li>
+                        <li>openai/gpt-4o-mini-audio-preview</li>
+                        <li>openai/gpt-4o-mini-audio-preview-2024-12-17</li>
+                        <li>openai/gpt-4o-mini-realtime-preview</li>
+                        <li>openai/gpt-4o-mini-realtime-preview-2024-12-17</li>
+                        <li>openai/gpt-4o-mini-search-preview</li>
+                        <li>openai/gpt-4o-mini-search-preview-2025-03-11</li>
+                        <li>openai/gpt-4o-mini-tts</li>
+                        <li>openai/gpt-4o-mini-transcribe</li>
+                        <li>openai/gpt-4o-realtime-preview</li>
+                        <li>openai/gpt-4o-realtime-preview-2024-10-01</li>
+                        <li>openai/gpt-4o-realtime-preview-2024-12-17</li>
+                        <li>openai/gpt-4o-realtime-preview-2025-06-03</li>
+                        <li>openai/gpt-4o-search-preview</li>
+                        <li>openai/gpt-4o-search-preview-2025-03-11</li>
+                        <li>openai/gpt-4o-transcribe</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>GPT-5 Series (e.g., gpt-5, gpt-5-mini, gpt-5-nano, various dates)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Represents the next generation of OpenAI's general intelligence. Expected to offer significantly enhanced reasoning, factuality, and multimodal understanding. `mini` and `nano` versions will likely provide optimized cost/performance tradeoffs.
+                        <br><strong>Weaknesses:</strong> As future models, specific capabilities are speculative. Access and pricing will be at the cutting edge.
+                    </p>
+                    <ul>
+                        <li>openai/gpt-5</li>
+                        <li>openai/gpt-5-2025-08-07</li>
+                        <li>openai/gpt-5-chat-latest</li>
+                        <li>openai/gpt-5-mini</li>
+                        <li>openai/gpt-5-mini-2025-08-07</li>
+                        <li>openai/gpt-5-nano</li>
+                        <li>openai/gpt-5-nano-2025-08-07</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Image Generation (DALL-E 2, DALL-E 3, gpt-image-1)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Generates high-quality images from text descriptions. DALL-E 3 is particularly good at understanding complex prompts and integrating text into images. `gpt-image-1` indicates further integration with the GPT ecosystem.
+                        <br><strong>Weaknesses:</strong> Can sometimes misinterpret nuanced requests. Ethical considerations around generated content and bias in training data. Not suitable for text generation.
+                    </p>
+                    <ul>
+                        <li>openai/dall-e-2</li>
+                        <li>openai/dall-e-3</li>
+                        <li>openai/gpt-image-1</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Speech-to-Text (Whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Highly accurate speech transcription in multiple languages. `gpt-4o` integrations suggest even better performance or multimodal context.
+                        <br><strong>Weaknesses:</strong> Performance can degrade with very noisy audio or highly specialized jargon without fine-tuning.
+                    </p>
+                    <ul>
+                        <li>openai/whisper-1</li>
+                        <li>openai/gpt-4o-transcribe</li>
+                        <li>openai/gpt-4o-mini-transcribe</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Text-to-Speech (TTS-1, TTS-1-HD, gpt-4o-mini-tts)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Generates natural-sounding speech from text. `HD` versions offer higher fidelity. Integrated with `gpt-4o` for potentially more nuanced output.
+                        <br><strong>Weaknesses:</strong> Limited voice options (without custom training). May not perfectly capture specific emotional tones or highly technical pronunciations without specific customization.
+                    </p>
+                    <ul>
+                        <li>openai/gpt-4o-mini-tts</li>
+                        <li>openai/tts-1</li>
+                        <li>openai/tts-1-1106</li>
+                        <li>openai/tts-1-hd</li>
+                        <li>openai/tts-1-hd-1106</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Text Embeddings (ada-002, text-embedding-3-small, text-embedding-3-large)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Converts text into numerical vectors, essential for semantic search, retrieval-augmented generation (RAG), clustering, and classification. `embedding-3` models are more performant and cost-effective.
+                        <br><strong>Weaknesses:</strong> Embeddings are not directly generative; they require downstream models or algorithms for interpretation.
+                    </p>
+                    <ul>
+                        <li>openai/text-embedding-ada-002</li>
+                        <li>openai/text-embedding-3-large</li>
+                        <li>openai/text-embedding-3-small</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Moderation Models (omni-moderation-latest, 2024-09-26)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Designed to detect and filter unsafe or inappropriate content, crucial for ethical AI deployment.
+                        <br><strong>Weaknesses:</strong> Can sometimes be overzealous or miss subtle forms of problematic content. Requires careful integration and review for specific use cases.
+                    </p>
+                    <ul>
+                        <li>openai/omni-moderation-2024-09-26</li>
+                        <li>openai/omni-moderation-latest</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Older/Experimental/Specialized OpenAI Models (e.g., davinci-002, babbage-002, codex-mini, computer-use, o1, o3, o4)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Foundational or experimental models. Older models (`davinci`, `babbage`) are useful for understanding model evolution or very specific legacy tasks. `Codex` was specialized for code. `computer-use` and `o1/o3/o4` variants indicate experimental/advanced internal research models, potentially offering unique capabilities.
+                        <br><strong>Weaknesses:</strong> Older models are less capable than modern GPT versions. Experimental models may have limited access, stability, or documentation. Specific strengths/weaknesses for `o1/o3/o4` are often internal.
+                    </p>
+                    <ul>
+                        <li>openai/babbage-002</li>
+                        <li>openai/codex-mini-latest</li>
+                        <li>openai/computer-use-preview</li>
+                        <li>openai/computer-use-preview-2025-03-11</li>
+                        <li>openai/davinci-002</li>
+                        <li>openai/o1</li>
+                        <li>openai/o1-2024-12-17</li>
+                        <li>openai/o1-mini</li>
+                        <li>openai/o1-mini-2024-09-12</li>
+                        <li>openai/o1-pro</li>
+                        <li>openai/o1-pro-2025-03-19</li>
+                        <li>openai/o3</li>
+                        <li>openai/o3-2025-04-16</li>
+                        <li>openai/o3-deep-research</li>
+                        <li>openai/o3-deep-research-2025-06-26</li>
+                        <li>openai/o3-mini</li>
+                        <li>openai/o3-mini-2025-01-31</li>
+                        <li>openai/o3-pro</li>
+                        <li>openai/o3-pro-2025-06-10</li>
+                        <li>openai/o4-mini</li>
+                        <li>openai/o4-mini-2025-04-16</li>
+                        <li>openai/o4-mini-deep-research</li>
+                        <li>openai/o4-mini-deep-research-2025-06-26</li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>Gemini Models Overview</strong></summary>
+        <p>Google DeepMind's Gemini series focuses on multimodal reasoning, extended context windows, and robust performance across various tasks. They often emphasize safety and a responsible AI approach.</p>
+        <ul>
+            <li>
+                <details>
+                    <summary><strong>Gemini 1.5 Series (Pro, Flash, 8b variants)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Exceptional long-context window (up to 1 million tokens for 1.5 Pro) ideal for processing entire research papers or large datasets. Strong multimodal capabilities (text, image, audio, video). `Flash` models offer speed and cost-efficiency.
+                        <br><strong>Weaknesses:</strong> Can be resource-intensive for very large contexts. Still under active development with frequent updates.
+                    </p>
+                    <ul>
+                        <li>gemini/gemini-1.5-flash</li>
+                        <li>gemini/gemini-1.5-flash-002</li>
+                        <li>gemini/gemini-1.5-flash-8b</li>
+                        <li>gemini/gemini-1.5-flash-8b-001</li>
+                        <li>gemini/gemini-1.5-flash-8b-latest</li>
+                        <li>gemini/gemini-1.5-flash-latest</li>
+                        <li>gemini/gemini-1.5-pro</li>
+                        <li>gemini/gemini-1.5-pro-002</li>
+                        <li>gemini/gemini-1.5-pro-latest</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Gemini 2.0 Series (Flash, Pro, Lite, Exp variants)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Successor or parallel line to 1.5, continuing focus on multimodal understanding and enhanced reasoning. `Flash` versions prioritize speed, `Lite` for efficiency, and `Exp` for experimental features (e.g., image generation, thinking capabilities).
+                        <br><strong>Weaknesses:</strong> As a rapidly evolving series, stability and feature sets can shift. `Exp` models are not typically production-ready.
+                    </p>
+                    <ul>
+                        <li>gemini/gemini-2.0-flash</li>
+                        <li>gemini/gemini-2.0-flash-001</li>
+                        <li>gemini/gemini-2.0-flash-exp</li>
+                        <li>gemini/gemini-2.0-flash-exp-image-generation</li>
+                        <li>gemini/gemini-2.0-flash-lite</li>
+                        <li>gemini/gemini-2.0-flash-lite-001</li>
+                        <li>gemini/gemini-2.0-flash-lite-preview</li>
+                        <li>gemini/gemini-2.0-flash-lite-preview-02-05</li>
+                        <li>gemini/gemini-2.0-flash-preview-image-generation</li>
+                        <li>gemini/gemini-2.0-flash-thinking-exp</li>
+                        <li>gemini/gemini-2.0-flash-thinking-exp-01-21</li>
+                        <li>gemini/gemini-2.0-flash-thinking-exp-1219</li>
+                        <li>gemini/gemini-2.0-pro-exp</li>
+                        <li>gemini/gemini-2.0-pro-exp-02-05</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Gemini 2.5 Series (Flash, Pro, Lite, Preview variants)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> The latest iterations, building on the strengths of previous Gemini models with further improvements in multimodal understanding, reasoning, and efficiency. `Preview` and `Lite` versions cater to early access and lighter workloads respectively.
+                        <br><strong>Weaknesses:</strong> Still in active development, which means features and performance may change.
+                    </p>
+                    <ul>
+                        <li>gemini/gemini-2.5-flash</li>
+                        <li>gemini/gemini-2.5-flash-image-preview</li>
+                        <li>gemini/gemini-2.5-flash-lite</li>
+                        <li>gemini/gemini-2.5-flash-lite-preview-06-17</li>
+                        <li>gemini/gemini-2.5-flash-preview-05-20</li>
+                        <li>gemini/gemini-2.5-flash-preview-tts</li>
+                        <li>gemini/gemini-2.5-pro</li>
+                        <li>gemini/gemini-2.5-pro-preview-03-25</li>
+                        <li>gemini/gemini-2.5-pro-preview-05-06</li>
+                        <li>gemini/gemini-2.5-pro-preview-06-05</li>
+                        <li>gemini/gemini-2.5-pro-preview-tts</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Gemma Series (gemma-3-1b-it, gemma-3-4b-it, etc.)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Google's family of lightweight, open-source models designed for responsible AI development. Good performance for their size, making them suitable for local deployment, fine-tuning, and research on constrained environments.
+                        <br><strong>Weaknesses:</strong> Smaller models have less general knowledge and reasoning capability than large proprietary models. Require local infrastructure to run.
+                    </p>
+                    <ul>
+                        <li>gemini/gemma-3-12b-it</li>
+                        <li>gemini/gemma-3-1b-it</li>
+                        <li>gemini/gemma-3-27b-it</li>
+                        <li>gemini/gemma-3-4b-it</li>
+                        <li>gemini/gemma-3n-e2b-it</li>
+                        <li>gemini/gemma-3n-e4b-it</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Other/Experimental Gemini Models (gemini-exp-1206, learnlm-2.0-flash-experimental)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Represent cutting-edge research or specialized applications within the Google ecosystem. May offer unique insights or capabilities not yet broadly available.
+                        <br><strong>Weaknesses:</strong> Typically not for production use; limited documentation, support, and stability.
+                    </p>
+                    <ul>
+                        <li>gemini/gemini-exp-1206</li>
+                        <li>gemini/learnlm-2.0-flash-experimental</li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>Ollama Models Overview</strong></summary>
+        <p>Ollama facilitates running open-source LLMs locally on your machine. This allows for enhanced data privacy (no data leaves your environment) and customization, leveraging a wide array of community-contributed models.</p>
+        <ul>
+            <li>
+                <details>
+                    <summary><strong>Llama Series via Ollama (llama3:latest, llama3.1:8b, llama3.3:70b)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Meta AI's powerful open-source models, highly capable for general reasoning, coding, and multi-turn conversations. Running via Ollama provides full local control, essential for sensitive data. Various sizes (8b, 70b) cater to different hardware capabilities and performance needs.
+                        <br><strong>Weaknesses:</strong> Requires local hardware with sufficient CPU/GPU and RAM. Performance depends heavily on the model size and local resources.
+                    </p>
+                    <ul>
+                        <li>ollama/llama3.1:8b</li>
+                        <li>ollama/llama3.3:70b</li>
+                        <li>ollama/llama3:latest</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Mistral Series via Ollama (mistral:latest)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Known for being highly efficient and performant for its size, offering excellent capabilities (especially in reasoning and code) with lower resource requirements than larger models. Great for local deployment where resources are a concern.
+                        <br><strong>Weaknesses:</strong> While efficient, might not match the raw scale of the largest proprietary models for all tasks. Requires local setup.
+                    </p>
+                    <ul>
+                        <li>ollama/mistral:latest</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Qwen2.5-coder Series via Ollama (qwen2.5-coder:3b, 1.5b-base, 32b)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Specialized for code generation, completion, and debugging. Excellent for developers and scientists working with computational tasks. Various sizes for different resource levels.
+                        <br><strong>Weaknesses:</strong> Primarily focused on coding; general language tasks might not be as strong as general-purpose LLMs. Requires local setup.
+                    </p>
+                    <ul>
+                        <li>ollama/qwen2.5-coder:1.5b-base</li>
+                        <li>ollama/qwen2.5-coder:32b</li>
+                        <li>ollama/qwen2.5-coder:3b</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Phi4 Series via Ollama (phi4:latest, phi4-reasoning:latest)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Compact yet capable models, particularly good for reasoning tasks given their small size. Excellent for experimentation on less powerful hardware. `phi4-reasoning` highlights a specialized focus.
+                        <br><strong>Weaknesses:</strong> Very small models, so their general knowledge and complex reasoning capabilities are limited compared to larger models.
+                    </p>
+                    <ul>
+                        <li>ollama/phi4-reasoning:latest</li>
+                        <li>ollama/phi4:latest</li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details>
+                    <summary><strong>Gemma3 via Ollama (gemma3:4b)</strong></summary>
+                    <p>
+                        <strong>Strengths:</strong> Ollama's version of Google's Gemma, offering a small, efficient, open-source model suitable for local inference and fine-tuning. Good for data privacy and running on modest hardware.
+                        <br><strong>Weaknesses:</strong> Smaller model, thus less general intelligence and capacity than larger models.
+                    </p>
+                    <ul>
+                        <li>ollama/gemma3:4b</li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </details>
+
+    <h2 id="applications-apis">2. Applications and APIs for Biohub Network Scientists</h2>
+    <p>The Chan Zuckerberg Biohub Network provides several tools and platforms to facilitate the use of LLMs in a secure and integrated environment.</p>
+
+    <ul>
+        <li>
+            <details>
+                <summary><strong>LibreChat (Open-Source Chat UI)</strong></summary>
+                <p>
+                    LibreChat is an open-source, self-hosted AI chatbot UI that provides a user-friendly interface similar to popular AI chat applications. It supports multiple LLM providers and models, allowing scientists to experiment with different backends through a consistent chat experience.
+                    <br><strong>Access:</strong> <a href="https://sam.czbiohub.org" target="_blank">https://sam.czbiohub.org</a>
+                    <br><strong>Use Cases:</strong> Interactive brainstorming, quick data summarization, code snippets generation, general Q&A, and experimenting with various LLMs in a secure chat environment.
+                    <br><strong>Note on Data Privacy:</strong> When using LibreChat configured with external models (e.g., OpenAI, Gemini), your input data will be transmitted to those external providers for processing. For maximum data privacy, ensure you are using LibreChat with models hosted exclusively within the Biohub Network (e.g., via the LiteLLM proxy pointing to locally provisioned Ollama models).
+                </p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary><strong>LiteLLM Proxy API</strong></summary>
+                <p>
+                    LiteLLM provides a unified API interface to access multiple LLMs (including all models listed in this document) from various providers (OpenAI, Gemini, Ollama, etc.) through a single endpoint. This simplifies development by abstracting away the differences between LLM APIs. The Biohub Network's LiteLLM proxy ensures that all API calls are routed securely and managed centrally.
+                    <br><strong>Access:</strong> <a href="http://sam.czbiohub.org:8000" target="_blank">http://sam.czbiohub.org:8000</a> (This API endpoint is configured to provide access to all listed models.)
+                    <br><strong>Use Cases:</strong> Building custom applications that need to switch between different LLMs, A/B testing models, integrating LLMs into existing scientific pipelines, and developing agentic workflows.
+                    <br><strong>Note on Data Privacy:</strong> LiteLLM acts as a proxy. When configured to access external models (e.g., OpenAI, Gemini), your data will be forwarded to those external providers. However, LiteLLM is also used to access locally-hosted models like Ollama, which keep data entirely within the Biohub Network. Always confirm the backend model in use for data sensitivity.
+                </p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary><strong>Ollama (Local LLM Runtime)</strong></summary>
+                <p>
+                    Ollama is a tool for running large language models locally on your machine or on dedicated infrastructure. It provides a simple command-line interface and API for pulling, running, and managing open-source LLMs using GPUs installed on Bruno. Using Ollama, whether directly or via LiteLLM, ensures maximum data privacy as your data never leaves the Biohub Network's controlled environment.
+                    <br><strong>Access via Module:</strong> Ollama is available as a module on <a href="https://bruno.czbiohub.org" target="_blank">bruno.czbiohub.org</a>, allowing direct local deployment and interaction with open-source models on Biohub compute resources.
+                    <br><strong>Access via LiteLLM Proxy:</strong> You can also access Ollama models through the <a href="http://sam.czbiohub.org:8000" target="_blank">LiteLLM Proxy API</a>. When using Ollama models via LiteLLM, the proxy is configured to automatically provision and start a dedicated GPU node on <a href="https://bruno.czbiohub.org" target="_blank">bruno.czbiohub.org</a> to host the selected Ollama model. This provides a seamless way to leverage powerful open-source models with Biohub's GPU resources while maintaining data privacy within the network.
+                    <br><strong>Use Cases:</strong> Research with highly sensitive or proprietary data, custom model fine-tuning, experimenting with various open-source models, and development of applications requiring on-premises LLM inference.
+                </p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary><strong>omni-engineer-czb Application</strong></summary>
+                <p>
+                    The `omni-engineer-czb` application is a fork from LBL's <a href="https://github.com/lbnl-science-it/omni-engineer-lbl.git" target="_blank">https://github.com/lbnl-science-it/omni-engineer-lbl.git</a>. This CZB fork is preconfigured to work seamlessly with Bruno and the Chan Zuckerberg Biohub Network's Service for AI Models (sam.czbiohub.org). The current CZB installation supports LLMs from OpenAI, Google/Gemini, and Ollama (when running locally on Bruno).
+                    <br><strong>Access:</strong> `omni-engineer-czb` is available as a module on <a href="https://bruno.czbiohub.org" target="_blank">bruno.czbiohub.org</a>. After loading the module, it can be started with the command <code>omni-engineer</code>.
+                    <br><strong>Model Selection:</strong> The code defaults to the <code>openai/gpt-4</code> model for queries and <code>openai/gpt-3.5-turbo</code> for editing. To choose another model, you can get the list of available models with the command <code>/list_models</code>. You can then change the default query model with <code>/change_model</code> or the editor model with <code>/change_editor</code>.
+                    <br><strong>Ollama Integration:</strong> If an Ollama model is selected, `omni-engineer-czb` will check to see if Ollama is currently running on bruno. If it is not currently running, a new 4-hour job will be automatically launched on Bruno to serve Ollama models. There will be a slight delay before the model responds initially if a new Ollama instance must be launched, but further queries should be quick.
+                    <br><strong>Utility Tool:</strong> This fork also includes a tool, <code>format_omni_markdown.py</code>, designed to format saved Markdown chat logs from Omni Engineer for easy reading.
+                    <br><strong>Use Cases:</strong> Code editing and generation, leveraging diverse LLMs available via the LiteLLM proxy. 
+                    <br><strong>Note on Data Privacy:</strong> The data privacy considerations for `omni-engineer-czb` depend on which backend LLM it is configured to use. Follow the guidelines for the specific LLM being invoked. For maximum data privacy, utilize Ollama models running locally on Bruno.
+                </p>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary><strong>VS Code Integration with LiteLLM Proxy</strong></summary>
+                <p>
+                    Visual Studio Code can be configured to leverage the LiteLLM proxy, allowing Biohub Network scientists to use various LLMs directly within their development environment. This setup streamlines coding and experimental workflows by integrating AI assistance right where you write your code.
+                    <br><strong>Setup Guide:</strong> For detailed instructions on how to set this up, please refer to this shared document: <a href="https://docs.google.com/document/d/11iA9r6I9RQlvkpPdfeB9vJjxU2JQ-B4WRap8ZC0DL3Q/edit?tab=t.0#heading=h.s87rdmnlw3va" target="_blank">VS Code LiteLLM Proxy Setup Guide</a>.
+                    <br><strong>Use Cases:</strong> AI-assisted coding, real-time code suggestions, intelligent debugging, generating documentation, and integrating LLMs into scientific programming tasks directly from your IDE.
+                    <br><strong>Note on Data Privacy:</strong> As with LiteLLM directly, the privacy implications depend on the specific LLM model selected for use within VS Code. Opt for Ollama models provisioned on Biohub infrastructure for maximum data privacy.
+                </p>
+            </details>
+        </li>
+    </ul>
+
+    <h2>3. Key LLM uses for Biohub Network Scientists</h2>
+    <p>LLMs can augment scientific workflows in numerous ways, from early-stage research to publication.</p>
+    <ul>
+        <li><strong>Literature Review & Summarization:</strong> Quickly extract key findings, summarize papers, identify research gaps, and organize information from vast corpora.</li>
+        <li><strong>Hypothesis Generation & Brainstorming:</strong> Assist in generating novel hypotheses, exploring experimental designs, or identifying connections between disparate research areas.</li>
+        <li><strong>Code Generation & Debugging:</strong> Generate boilerplate code for data analysis (Python, R), debug existing scripts, or translate code between languages.</li>
+        <li><strong>Scientific Writing & Editing:</strong> Aid in drafting grant proposals, manuscript sections, abstracts, or improve the clarity and grammar of scientific text.</li>
+        <li><strong>Data Annotation & Extraction:</strong> Automate the extraction of structured information from unstructured text (e.g., experimental conditions, protein interactions from papers).</li>
+        <li><strong>Natural Language Interface:</strong> Create more intuitive interfaces for interacting with databases, APIs, or complex software.</li>
+        <li><strong>Pre-analysis Data Exploration:</strong> Generate initial insights or summarize trends from raw data descriptions.</li>
+    </ul>
+
+    <h2>4. Critical Considerations for Biohub Network Scientists</h2>
+    <p>While powerful, LLMs come with significant challenges and ethical implications that must be addressed.</p>
+    <ul>
+        <li><strong>Data Privacy & Security:</strong>
+            <ul>
+                <li><strong>Never input sensitive, proprietary, or patient-identifiable data into public LLM services (e.g., ChatGPT, Claude, Gemini web interfaces).</strong> Assume any data submitted may be used for training or retained by the provider.</li>
+                <li>When using Biohub Network-provided tools that interface with external models (e.g., OpenAI, Gemini), be aware that your input data is sent to those external providers. While the Biohub Network uses secure integrations, the data itself is processed externally and subject to the provider's policies.</li>
+                <li>For maximum data privacy, prioritize **local deployment of open-source models** (such as Ollama models run directly on Biohub infrastructure or via the LiteLLM proxy which provisions local GPU nodes on Bruno) or use Biohub Network-approved API integrations that *exclusively use models hosted within the Biohub Network*.</li>
+                <li>Always ensure the model and access method align with the sensitivity of your data.</li>
+            </ul>
+        </li>
+        <li><strong>Accuracy & Hallucinations:</strong>
+            <ul>
+                <li>LLMs can generate factually incorrect information ("hallucinations") confidently.</li>
+                <li><strong>Always verify LLM outputs</strong> against reliable sources, especially for scientific facts, experimental protocols, or code.</li>
+            </ul>
+        </li>
+        <li><strong>Bias:</strong> LLMs are trained on vast datasets that reflect existing human biases. Be aware that outputs may exhibit these biases, which can affect research outcomes or interpretations.</li>
+        <li><strong>Reproducibility & Transparency:</strong> Documenting the use of LLMs in research is crucial for reproducibility. Clearly state which models were used, prompts, and how outputs were validated.</li>
+            <li><strong>Cost & Computational Resources:</strong>
+            <ul>
+                <li>Proprietary APIs incur costs based on usage.</li>
+                <li>Fine-tuning or hosting large open-source models requires significant computational resources (GPUs).</li>
+            </ul>
+        </li>
+        <li><strong>Ethical Use:</strong> Consider the broader ethical implications of LLM-assisted research, including authorship, intellectual property, and potential for misuse.</li>
+        <li><strong>Prompt Engineering:</strong> The quality of an LLM's output is highly dependent on the quality of the input prompt. Learning effective prompt engineering techniques is vital.</li>
+        <li><strong>Retrieval-Augmented Generation (RAG):</strong> For grounding LLMs in specific, reliable information (e.g., Biohub Network's internal knowledge base, specific scientific literature), RAG architectures are increasingly important. This involves retrieving relevant documents and feeding them to the LLM alongside the query.</li>
+    </ul>
+
+    <h2>5. How to Stay Updated</h2>
+    <p>The LLM landscape changes almost daily. Here are ways Biohub Network scientists can keep abreast:</p>
+    <ul>
+        <li>Follow major AI research labs' blogs and publications (OpenAI, Anthropic, Google DeepMind, Meta AI).</li>
+        <li>Subscribe to reputable AI newsletters and summaries (e.g., TLDR AI, The Batch by DeepLearning.AI).</li>
+        <li>Engage with AI communities on platforms like Hugging Face, arXiv, or specialized scientific AI forums.</li>
+        <li>Attend relevant webinars, conferences, and workshops on AI in science.</li>
+        <li>Experiment hands-on with new models and tools in a secure environment.</li>
+    </ul>
+
+    <footer>
+        <p>Disclaimer: This information is a static overview as of its creation and does not represent real-time updates. The strengths and weaknesses provided are general for model families and may not apply identically to every specific version or preview. Always consult official sources and exercise critical judgment when using LLMs in scientific research. Data privacy and verification of facts are paramount.</p>
+        <p>&copy; 2023-2024 Chan Zuckerberg Biohub Network. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
